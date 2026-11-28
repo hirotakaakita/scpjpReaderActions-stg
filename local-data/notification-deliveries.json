@@ -8288,6 +8288,32 @@
       "startedAt": "2026-11-20T12:37:44.769Z",
       "messageName": "projects/scpjp-reader-stg/messages/-4500860722960601756",
       "sentAt": "2026-11-20T12:37:53.262Z"
+    },
+    {
+      "id": "pt/2026-11-28",
+      "lang": "pt",
+      "window": "2026-11-28",
+      "items": [
+        {
+          "itemId": "scp-series-3359",
+          "titleJP": "Cara Seco"
+        },
+        {
+          "itemId": "scp-series-5994",
+          "titleJP": "Você Não Pode Superar Porcos com Porcos"
+        },
+        {
+          "itemId": "scp-series-6979",
+          "titleJP": "Desfile Noturno de um Único Demônio"
+        },
+        {
+          "itemId": "scp-series-4510",
+          "titleJP": "Expresso Primeira Classe Prime da Avelar™!"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-11-28T22:29:43.681Z"
     }
   ]
 }
