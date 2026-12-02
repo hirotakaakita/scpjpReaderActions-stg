@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Intelligent × Biologique",
+      "introduction": "Explorez le thème « Intelligent × Biologique » et comparez les points communs et les différences de ces anomalies.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Reptile difficile à détruire",
+          "blurb": "SCP-682 est une grande créature vaguement reptilienne d'origine inconnue.Elle semble être extrêmement intelligente, et a été observée discutant de manière complexe avec SCP-079 au cours de leur bref contact.",
+          "url": "http://fondationscp.wikidot.com/scp-682",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-682/682new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Bigfoot",
+          "blurb": "SCP-1000 est un singe nocturne et omnivore, classé dans la branche des Hominini, avec les genres Pan et Homo.La taille des adultes varie de 1,5 à 3 m de hauteur, et ils pèsent entre 90 et 270 kg.",
+          "url": "http://fondationscp.wikidot.com/scp-1000",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "Des enregistrements indiquent que SCP-105 est née en ████, et était donc âgée de ██ ans à l'époque de sa récupération.",
+          "url": "http://fondationscp.wikidot.com/scp-105",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-239",
+          "title": "L'Enfant sorcière",
+          "blurb": "SCP-239 semble être une petite fille d'environ 8 ans, mesurant 1 mètre de hauteur et pesant 20,4 kg.Le sujet a de longs cheveux blonds.",
+          "url": "http://fondationscp.wikidot.com/scp-239",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-239/SCP-239.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "Le Vieil Homme de nulle part",
+          "blurb": "SCP-1440 est un homme d'origine ethnique et d’âge inconnu.",
+          "url": "http://fondationscp.wikidot.com/scp-1440",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1440/Leo_Tolstoy_1897.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-082",
+          "title": "\"Fernand\" le cannibale",
+          "blurb": "Mesurant approximativement 2,4 mètres de haut et pesant plus de 310 kg, les caractéristiques physiques de SCP-082 sont extrêmement disproportionnées.",
+          "url": "http://fondationscp.wikidot.com/scp-082",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-082/SCP-082-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3171",
+          "title": "Comment la Fondation en est arrivée à gérer un service de téléphone rose",
+          "blurb": "SCP-3171 est une plante achlorophyleuse du genre Hydnora.Chaque instance de SCP-3171 est consciente et dotée d’une intelligence globalement comparable à celle d’un humain moyen.",
+          "url": "http://fondationscp.wikidot.com/scp-3171",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-3171/Cephalocereus.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1867",
+          "title": "Un Gentleman",
+          "blurb": "SCP-1867 est conscient, intelligent, et est capable de communiquer par télépathie avec des individus situés à moins de cinq (5) mètres de lui.",
+          "url": "http://fondationscp.wikidot.com/scp-1867",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1867/Nudibranch_Nembrotha_kubaryana.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }
