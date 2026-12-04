@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-28T07:45:07.302Z",
+  "lastUpdated": "2026-12-04T21:11:10.246Z",
   "language": "ko",
-  "totalCount": 4111,
+  "totalCount": 4119,
   "status": "completed",
-  "duration": 2734,
+  "duration": 3156,
   "statistics": {
-    "translated": 4111,
+    "translated": 4119,
     "untranslated": 0,
     "withImage": 2124
   },

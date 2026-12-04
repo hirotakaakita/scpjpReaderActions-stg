@@ -4666,11 +4666,11 @@
           ]
         },
         {
-          "itemId": "scp-series-2669",
-          "title": "Khevtuul 1",
-          "blurb": "La mission initiale de SCP-2669 était l'observation directe d'exoplanètes supposées capables d'accueillir des formes de vie similaires à celles présentes sur Terre, une tâche au-delà des capacités de la science classiqu…",
-          "url": "http://fondationscp.wikidot.com/scp-2669",
-          "imageUrl": "https://fondationscp.wdfiles.com/local--resized-images/scp-2669/one.jpg/thumbnail.jpg",
+          "itemId": "scp-series-3060",
+          "title": "Paralysie du sommeil",
+          "blurb": "Les matériaux individuels qui composent les instances de SCP-3060 sont non-anormaux et fonctionnent de la même manière qu'une machine VPPC normale de cette taille et de cette marque.",
+          "url": "http://fondationscp.wikidot.com/scp-3060",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-3060/cpap.jpg",
           "sourceTags": [
             "humanoid",
             "mechanical"
@@ -6135,11 +6135,11 @@
           ]
         },
         {
-          "itemId": "scp-series-2669",
-          "title": "Khevtuul 1",
-          "blurb": "La mission initiale de SCP-2669 était l'observation directe d'exoplanètes supposées capables d'accueillir des formes de vie similaires à celles présentes sur Terre, une tâche au-delà des capacités de la science classiqu…",
-          "url": "http://fondationscp.wikidot.com/scp-2669",
-          "imageUrl": "https://fondationscp.wdfiles.com/local--resized-images/scp-2669/one.jpg/thumbnail.jpg",
+          "itemId": "scp-series-2805",
+          "title": "Disney dans la glace",
+          "blurb": "SCP-2805 est la tête coupée de l'industriel américain Walt Disney, figée dans un congélateur cryogénique.Deux téléphones à cadran sont attachés au congélateur, datant d'environ 1966.",
+          "url": "http://fondationscp.wikidot.com/scp-2805",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-2805/2805.png",
           "sourceTags": [
             "mechanical",
             "biological"

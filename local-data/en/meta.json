@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-11-28T07:45:56.633Z",
+  "lastUpdated": "2026-12-04T21:12:09.697Z",
   "language": "en",
-  "totalCount": 10319,
+  "totalCount": 10334,
   "status": "completed",
-  "duration": 7731,
+  "duration": 8648,
   "statistics": {
-    "translated": 10319,
+    "translated": 10334,
     "untranslated": 0,
-    "withImage": 5990
+    "withImage": 6004
   },
   "dataFile": "scp-data.json",
   "tagSchemaVersion": 2
