@@ -1096,29 +1096,8 @@
       "lastSentWindow": "2026-11-15"
     },
     "pt": {
-      "items": [
-        {
-          "itemId": "scp-series-744",
-          "titleJP": "Propósito Maior"
-        },
-        {
-          "itemId": "scp-series-768",
-          "titleJP": "Despertador de Longo Alcance"
-        },
-        {
-          "itemId": "scp-series-3923",
-          "titleJP": "Ficus Negotium"
-        },
-        {
-          "itemId": "scp-series-5908",
-          "titleJP": "Balas Perdidas"
-        },
-        {
-          "itemId": "scp-series-pt-146",
-          "titleJP": "VPN Mental"
-        }
-      ],
-      "lastSentWindow": "2026-11-28"
+      "items": [],
+      "lastSentWindow": "2026-12-05"
     },
     "th": {
       "items": [
@@ -1308,5 +1287,5 @@
       "lastSentWindow": "2026-11-08"
     }
   },
-  "updatedAt": "2026-12-04T21:16:51.251Z"
+  "updatedAt": "2026-12-05T22:42:06.139Z"
 }
