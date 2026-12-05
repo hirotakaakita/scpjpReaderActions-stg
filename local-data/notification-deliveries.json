@@ -8316,6 +8316,36 @@
       "startedAt": "2026-11-28T22:29:43.681Z",
       "messageName": "projects/scpjp-reader-stg/messages/8954713808012069535",
       "sentAt": "2026-11-28T22:29:45.919Z"
+    },
+    {
+      "id": "pt/2026-12-05",
+      "lang": "pt",
+      "window": "2026-12-05",
+      "items": [
+        {
+          "itemId": "scp-series-744",
+          "titleJP": "Propósito Maior"
+        },
+        {
+          "itemId": "scp-series-768",
+          "titleJP": "Despertador de Longo Alcance"
+        },
+        {
+          "itemId": "scp-series-3923",
+          "titleJP": "Ficus Negotium"
+        },
+        {
+          "itemId": "scp-series-5908",
+          "titleJP": "Balas Perdidas"
+        },
+        {
+          "itemId": "scp-series-pt-146",
+          "titleJP": "VPN Mental"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-05T22:42:06.139Z"
     }
   ]
 }
