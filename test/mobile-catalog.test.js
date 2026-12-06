@@ -1,4 +1,11 @@
 const { test } = require('node:test');
+
+test('comic chronology survives mobile delivery independently of article creation', () => {
+ const source = catalog();
+ source.data[0].mangaUpdatedAt = '2026-12-03T00:00:00Z';
+ const row = mobileCatalog(source, 'jp').data[0];
+ assert.equal(row.mangaUpdatedAt, '2026-12-03T00:00:00Z');
+});
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');

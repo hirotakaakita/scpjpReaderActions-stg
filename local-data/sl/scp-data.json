@@ -1,7 +1,7 @@
 {
   "totalCount": 55,
   "language": "sl",
-  "timestamp": "2026-12-04T21:11:10.246Z",
+  "timestamp": "2026-12-06T13:30:20.674Z",
   "duration": 35,
   "status": "completed",
   "statistics": {
@@ -582,7 +582,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "5a8ce12edd7c6cdc351ec96f9e2775c5bd6ae44762063f24d8735ffcd14fa105"
+      "descriptionContentSha256": "5a8ce12edd7c6cdc351ec96f9e2775c5bd6ae44762063f24d8735ffcd14fa105",
+      "mangaUpdatedAt": "2026-09-20T15:21:13.000Z"
     },
     {
       "itemId": "scp-series-003",
@@ -884,7 +885,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "1ec0827aa2fa8ee8259156a37aa4fd76fa250252e8b7a3d0f9a772b2bc1d38fd"
+      "descriptionContentSha256": "1ec0827aa2fa8ee8259156a37aa4fd76fa250252e8b7a3d0f9a772b2bc1d38fd",
+      "mangaUpdatedAt": "2026-09-20T21:24:51.000Z"
     },
     {
       "itemId": "scp-series-006",
@@ -993,7 +995,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "b032abf69a13dda5c463a9d97385f8f49b109ee5f040bfcc71149ead5162390f"
+      "descriptionContentSha256": "b032abf69a13dda5c463a9d97385f8f49b109ee5f040bfcc71149ead5162390f",
+      "mangaUpdatedAt": "2026-09-20T21:24:59.000Z"
     },
     {
       "itemId": "scp-series-007",
@@ -1185,7 +1188,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "837e462f7e8e9e93495958b2291dc04dd007d696bb9b8f950b2c058a4d946a83"
+      "descriptionContentSha256": "837e462f7e8e9e93495958b2291dc04dd007d696bb9b8f950b2c058a4d946a83",
+      "mangaUpdatedAt": "2026-09-20T15:21:19.000Z"
     },
     {
       "itemId": "scp-series-009",
@@ -1288,7 +1292,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "10f4ff5d0b2652f4d9c8c029de967bcd141ba4d66b1f5daca76e0499c020efaf"
+      "descriptionContentSha256": "10f4ff5d0b2652f4d9c8c029de967bcd141ba4d66b1f5daca76e0499c020efaf",
+      "mangaUpdatedAt": "2026-09-20T21:25:06.000Z"
     },
     {
       "itemId": "scp-series-010",
@@ -1479,7 +1484,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "5b86e1c5bc3709cce7bb6c3afff4a478443229097e6792e76ba38b09b2457d44"
+      "descriptionContentSha256": "5b86e1c5bc3709cce7bb6c3afff4a478443229097e6792e76ba38b09b2457d44",
+      "mangaUpdatedAt": "2026-09-20T21:25:13.000Z"
     },
     {
       "itemId": "scp-series-012",
@@ -1661,7 +1667,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "795157c95d76ad0bd5baa21dfa38da9d5355acaea19915e81555d92df7619aae"
+      "descriptionContentSha256": "795157c95d76ad0bd5baa21dfa38da9d5355acaea19915e81555d92df7619aae",
+      "mangaUpdatedAt": "2026-09-20T21:25:20.000Z"
     },
     {
       "itemId": "scp-series-014",
@@ -1758,7 +1765,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "d297a381b900a44f6cc1dd292bce543cddea96ca2c8101f7b0a596395337e213"
+      "descriptionContentSha256": "d297a381b900a44f6cc1dd292bce543cddea96ca2c8101f7b0a596395337e213",
+      "mangaUpdatedAt": "2026-09-20T21:25:28.000Z"
     },
     {
       "itemId": "scp-series-015",
@@ -1943,7 +1951,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "2471a92e3d1f46e845ad7e17c9caa798bcac3601df622ef567070db80d86b67f"
+      "descriptionContentSha256": "2471a92e3d1f46e845ad7e17c9caa798bcac3601df622ef567070db80d86b67f",
+      "mangaUpdatedAt": "2026-09-28T02:02:47.000Z"
     },
     {
       "itemId": "scp-series-017",
@@ -2046,7 +2055,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "1f9c7fab02faac9415d04554464c8c85dfa08d64c94e8eff0f0ec11028c8a8e3"
+      "descriptionContentSha256": "1f9c7fab02faac9415d04554464c8c85dfa08d64c94e8eff0f0ec11028c8a8e3",
+      "mangaUpdatedAt": "2026-09-20T21:45:24.000Z"
     },
     {
       "itemId": "scp-series-018",
@@ -2153,7 +2163,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "dd3da4e3337cabc06188fb6a73192057ece080bcde19145469ce8ba18e25cddd"
+      "descriptionContentSha256": "dd3da4e3337cabc06188fb6a73192057ece080bcde19145469ce8ba18e25cddd",
+      "mangaUpdatedAt": "2026-09-20T21:41:59.000Z"
     },
     {
       "itemId": "scp-series-019",
@@ -2262,7 +2273,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "92aec3252ac45a91255286fc0907ae394b6e8cffd587e86af4267169d72913d9"
+      "descriptionContentSha256": "92aec3252ac45a91255286fc0907ae394b6e8cffd587e86af4267169d72913d9",
+      "mangaUpdatedAt": "2026-09-20T21:25:43.000Z"
     },
     {
       "itemId": "scp-series-020",
@@ -2379,7 +2391,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "9c52c538d523443543f3737d21d121b878318c9edb1860730a3c924750276110"
+      "descriptionContentSha256": "9c52c538d523443543f3737d21d121b878318c9edb1860730a3c924750276110",
+      "mangaUpdatedAt": "2026-09-20T21:25:50.000Z"
     },
     {
       "itemId": "scp-series-021",
@@ -2768,7 +2781,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "6260b9366a958c99b40aa196341db69d1372a321adb3add965e1458093ef6a38"
+      "descriptionContentSha256": "6260b9366a958c99b40aa196341db69d1372a321adb3add965e1458093ef6a38",
+      "mangaUpdatedAt": "2026-09-29T02:15:29.000Z"
     },
     {
       "itemId": "scp-series-043",
@@ -3115,7 +3129,8 @@
         "zh_Hant"
       ],
       "descriptionCheckedAt": "2026-12-04T20:57:51.911Z",
-      "descriptionContentSha256": "fb07f33523a1b26450ed3dcb11e7401b8ef7cce71bb22a2d33b8bafce5fdc2b9"
+      "descriptionContentSha256": "fb07f33523a1b26450ed3dcb11e7401b8ef7cce71bb22a2d33b8bafce5fdc2b9",
+      "mangaUpdatedAt": "2026-09-20T15:21:42.000Z"
     },
     {
       "itemId": "scp-series-079",
