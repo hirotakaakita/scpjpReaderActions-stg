@@ -48,6 +48,20 @@
       "startedAt": "2026-12-10T00:15:39.884Z",
       "messageName": "projects/scpjp-reader-stg/messages/-1915142358834394211",
       "sentAt": "2026-12-10T00:15:42.008Z"
+    },
+    {
+      "id": "jp/2026-12-16",
+      "lang": "jp",
+      "window": "2026-12-16",
+      "items": [
+        {
+          "itemId": "weekly-006",
+          "titleJP": "生き物が心に触れるとき"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-16T10:55:53.377Z"
     }
   ]
 }
