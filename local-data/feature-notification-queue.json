@@ -2,13 +2,8 @@
   "version": 1,
   "pending": {
     "jp": {
-      "lastSentWindow": null,
-      "items": [
-        {
-          "itemId": "weekly-006",
-          "titleJP": "生き物が心に触れるとき"
-        }
-      ]
+      "lastSentWindow": "2026-12-16",
+      "items": []
     },
     "en": {
       "lastSentWindow": "2026-12-09",
@@ -209,5 +204,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-10T00:15:39.884Z"
+  "updatedAt": "2026-12-16T10:55:53.377Z"
 }
