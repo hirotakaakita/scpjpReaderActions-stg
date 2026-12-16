@@ -64,6 +64,20 @@
       "startedAt": "2026-12-16T10:55:53.377Z",
       "messageName": "projects/scpjp-reader-stg/messages/-7166194307520536824",
       "sentAt": "2026-12-16T10:55:55.225Z"
+    },
+    {
+      "id": "ko/2026-12-16",
+      "lang": "ko",
+      "window": "2026-12-16",
+      "items": [
+        {
+          "itemId": "weekly-006",
+          "titleJP": "정신 영향 × 생물"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-16T10:55:53.377Z"
     }
   ]
 }
