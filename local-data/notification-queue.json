@@ -1182,17 +1182,8 @@
       "lastSentWindow": "2026-11-15"
     },
     "pt": {
-      "items": [
-        {
-          "itemId": "scp-series-6861",
-          "titleJP": "Sic Semper Tyrannosaurus"
-        },
-        {
-          "itemId": "scp-ex-1551",
-          "titleJP": "Señor Porco"
-        }
-      ],
-      "lastSentWindow": "2026-12-05"
+      "items": [],
+      "lastSentWindow": "2026-12-19"
     },
     "th": {
       "items": [
@@ -1449,5 +1440,5 @@
       "lastSentWindow": "2026-11-08"
     }
   },
-  "updatedAt": "2026-12-19T10:16:40.393Z"
+  "updatedAt": "2026-12-19T22:17:50.399Z"
 }

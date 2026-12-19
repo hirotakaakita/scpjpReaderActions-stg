@@ -8892,8 +8892,10 @@
         }
       ],
       "attempts": 1,
-      "status": "sending",
-      "startedAt": "2026-12-19T22:17:50.399Z"
+      "status": "sent",
+      "startedAt": "2026-12-19T22:17:50.399Z",
+      "messageName": "projects/scpjp-reader-stg/messages/1137145339561376943",
+      "sentAt": "2026-12-19T22:17:52.747Z"
     }
   ]
 }
