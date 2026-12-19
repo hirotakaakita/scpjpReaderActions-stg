@@ -8876,6 +8876,24 @@
       "startedAt": "2026-12-19T10:16:40.393Z",
       "messageName": "projects/scpjp-reader-stg/messages/-5217045090819762502",
       "sentAt": "2026-12-19T10:16:47.018Z"
+    },
+    {
+      "id": "pt/2026-12-19",
+      "lang": "pt",
+      "window": "2026-12-19",
+      "items": [
+        {
+          "itemId": "scp-series-6861",
+          "titleJP": "Sic Semper Tyrannosaurus"
+        },
+        {
+          "itemId": "scp-ex-1551",
+          "titleJP": "Señor Porco"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-19T22:17:50.399Z"
     }
   ]
 }
