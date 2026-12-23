@@ -224,6 +224,20 @@
       "startedAt": "2026-12-23T18:19:03.554Z",
       "messageName": "projects/scpjp-reader-stg/messages/9204510506358842108",
       "sentAt": "2026-12-23T18:19:28.872Z"
+    },
+    {
+      "id": "hu/2026-12-23",
+      "lang": "hu",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "Emberalak × Elmebefolyásolás"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T18:19:03.554Z"
     }
   ]
 }
