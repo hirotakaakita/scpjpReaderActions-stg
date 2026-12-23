@@ -208,6 +208,20 @@
       "startedAt": "2026-12-23T18:19:03.554Z",
       "messageName": "projects/scpjp-reader-stg/messages/6349237185563244921",
       "sentAt": "2026-12-23T18:19:25.257Z"
+    },
+    {
+      "id": "sv/2026-12-23",
+      "lang": "sv",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "Människoliknande × Sinnespåverkan"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T18:19:03.554Z"
     }
   ]
 }
