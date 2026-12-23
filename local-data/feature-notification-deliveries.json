@@ -240,6 +240,20 @@
       "startedAt": "2026-12-23T18:19:03.554Z",
       "messageName": "projects/scpjp-reader-stg/messages/2961657271981978764",
       "sentAt": "2026-12-23T18:19:32.413Z"
+    },
+    {
+      "id": "sl/2026-12-23",
+      "lang": "sl",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-005",
+          "titleJP": "Inteligenca"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T18:19:03.554Z"
     }
   ]
 }
