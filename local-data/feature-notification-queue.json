@@ -3,14 +3,19 @@
   "pending": {
     "jp": {
       "lastSentWindow": "2026-12-16",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "その人のそばで変わるもの"
+        }
+      ]
     },
     "en": {
       "lastSentWindow": "2026-12-09",
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Mind-affecting × Biological"
+          "itemId": "weekly-007",
+          "titleJP": "Humanoid × Mind-affecting"
         }
       ]
     },
@@ -18,8 +23,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "精神影响 × 生物"
+          "itemId": "weekly-007",
+          "titleJP": "人形 × 精神影响"
         }
       ]
     },
@@ -27,8 +32,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Ovlivnění mysli × Biologické"
+          "itemId": "weekly-007",
+          "titleJP": "Humanoidní × Ovlivnění mysli"
         }
       ]
     },
@@ -36,8 +41,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Geistesbeeinflussend × Biologisch"
+          "itemId": "weekly-007",
+          "titleJP": "Humanoid × Geistesbeeinflussend"
         }
       ]
     },
@@ -45,8 +50,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Influencia mental × Biológico"
+          "itemId": "weekly-007",
+          "titleJP": "Humanoide × Influencia mental"
         }
       ]
     },
@@ -54,8 +59,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Influence mentale × Biologique"
+          "itemId": "weekly-007",
+          "titleJP": "Humanoïde × Influence mentale"
         }
       ]
     },
@@ -63,21 +68,26 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Influenza mentale × Biologico"
+          "itemId": "weekly-007",
+          "titleJP": "Umanoide × Influenza mentale"
         }
       ]
     },
     "ko": {
       "lastSentWindow": "2026-12-16",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "인간형 × 정신 영향"
+        }
+      ]
     },
     "ru": {
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Воздействие на разум × Биологическое"
+          "itemId": "weekly-007",
+          "titleJP": "Гуманоид × Воздействие на разум"
         }
       ]
     },
@@ -85,8 +95,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Wpływ na umysł × Biologiczny"
+          "itemId": "weekly-007",
+          "titleJP": "Humanoidalny × Wpływ na umysł"
         }
       ]
     },
@@ -94,8 +104,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Influência mental × Biológico"
+          "itemId": "weekly-007",
+          "titleJP": "Humanoide × Influência mental"
         }
       ]
     },
@@ -103,8 +113,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "ส่งผลต่อจิตใจ × ชีวภาพ"
+          "itemId": "weekly-007",
+          "titleJP": "รูปร่างมนุษย์ × ส่งผลต่อจิตใจ"
         }
       ]
     },
@@ -112,8 +122,8 @@
       "lastSentWindow": "2026-11-25",
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Вплив на психіку × Біологічне"
+          "itemId": "weekly-007",
+          "titleJP": "Гуманоїд × Вплив на психіку"
         }
       ]
     },
@@ -121,8 +131,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Ảnh hưởng tâm trí × Sinh học"
+          "itemId": "weekly-007",
+          "titleJP": "Hình người × Ảnh hưởng tâm trí"
         }
       ]
     },
@@ -130,8 +140,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "精神影響 × 生物"
+          "itemId": "weekly-007",
+          "titleJP": "人形 × 精神影響"
         }
       ]
     },
@@ -139,8 +149,8 @@
       "lastSentWindow": "2026-11-25",
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Επίδραση στον νου × Βιολογία"
+          "itemId": "weekly-007",
+          "titleJP": "Ανθρωπόμορφα × Επίδραση στον νου"
         }
       ]
     },
@@ -148,8 +158,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Sinnespåverkan × Biologi"
+          "itemId": "weekly-007",
+          "titleJP": "Människoliknande × Sinnespåverkan"
         }
       ]
     },
@@ -157,8 +167,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Zihinsel etki × Biyoloji"
+          "itemId": "weekly-007",
+          "titleJP": "İnsansı × Zihinsel etki"
         }
       ]
     },
@@ -166,8 +176,8 @@
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-006",
-          "titleJP": "Elmebefolyásolás × Biológia"
+          "itemId": "weekly-007",
+          "titleJP": "Emberalak × Elmebefolyásolás"
         }
       ]
     },

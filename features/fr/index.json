@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Humanoïde × Influence mentale",
+      "introduction": "Explorez le thème « Humanoïde × Influence mentale » et comparez les points communs et les différences de ces anomalies.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-303",
+          "title": "L'Homme à la porte",
+          "blurb": "Les témoins décrivent SCP-303 comme une silhouette humanoïde, nue, asexuée, émaciée, avec une peau d’un brun rougeâtre.",
+          "url": "http://fondationscp.wikidot.com/scp-303",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-303/SCP303.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2284",
+          "title": "M. Menteur",
+          "blurb": "SCP-2284 est un humanoïde mâle d'origine indienne, presque génétiquement identique à SCP-2148.",
+          "url": "http://fondationscp.wikidot.com/scp-2284",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-2284/Change.PNG",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Plus aucun monstre",
+          "blurb": "SCP-122 est une veilleuse pour enfants dont le motif représente une étoile filante stylisée.Quand il est dans son état actif, SCP-122 émet entre 14 et 20 Lux.",
+          "url": "http://fondationscp.wikidot.com/scp-122",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-122/122-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Retenue scolaire",
+          "blurb": "SCP-026 est le bâtiment d'une école publique de trois (3) étages bâti en ████.Le bâtiment montre des anomalies spatiales.",
+          "url": "http://fondationscp.wikidot.com/scp-026",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-026/026-A.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5998",
+          "title": "L'Homme, ascendant",
+          "blurb": "SCP-5998 est un cadavre desséché et gelé en position agenouillée vers le sud du Pôle Nord, aux coordonnées 86°07'10.6\"N, 69°13'10.6\"W.SCP-5998 n'a subi aucune dégradation visible depuis sa découverte.",
+          "url": "http://fondationscp.wikidot.com/scp-5998",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-5998/mary.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1659",
+          "title": "Directoire K",
+          "blurb": "SCP-1659 est une organisation quasi-gouvernementale transcendant toutes les frontières et divisions politiques connues.",
+          "url": "http://fondationscp.wikidot.com/scp-1659",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1659/orgchart.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1083",
+          "title": "Crâne d'université",
+          "blurb": "Le crâne ne présente pas de propriétés anormales jusqu'à ce qu'il soit tenu à deux mains par un individu.",
+          "url": "http://fondationscp.wikidot.com/scp-1083",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1083/scp-1083.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1011",
+          "title": "Processus d'humanisation",
+          "blurb": "Le piédestal porte un inscription déclarant \"L'Homme est le plus important des moyens de production,\" et la fonte est estimée dater de l'année 1927.",
+          "url": "http://fondationscp.wikidot.com/scp-1011",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1011/axhead.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }
