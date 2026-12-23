@@ -24,13 +24,8 @@
       "items": []
     },
     "cs": {
-      "lastSentWindow": null,
-      "items": [
-        {
-          "itemId": "weekly-007",
-          "titleJP": "Humanoidní × Ovlivnění mysli"
-        }
-      ]
+      "lastSentWindow": "2026-12-23",
+      "items": []
     },
     "de": {
       "lastSentWindow": null,
@@ -199,5 +194,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-23T11:50:11.667Z"
+  "updatedAt": "2026-12-23T18:19:03.554Z"
 }
