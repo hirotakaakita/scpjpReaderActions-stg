@@ -20,13 +20,8 @@
       ]
     },
     "cn": {
-      "lastSentWindow": null,
-      "items": [
-        {
-          "itemId": "weekly-007",
-          "titleJP": "人形 × 精神影响"
-        }
-      ]
+      "lastSentWindow": "2026-12-23",
+      "items": []
     },
     "cs": {
       "lastSentWindow": null,
@@ -209,5 +204,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16T10:55:53.377Z"
+  "updatedAt": "2026-12-23T11:50:11.667Z"
 }
