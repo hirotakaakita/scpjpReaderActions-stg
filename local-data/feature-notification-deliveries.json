@@ -144,6 +144,20 @@
       "startedAt": "2026-12-23T18:19:03.554Z",
       "messageName": "projects/scpjp-reader-stg/messages/6556203416870692010",
       "sentAt": "2026-12-23T18:19:10.748Z"
+    },
+    {
+      "id": "es/2026-12-23",
+      "lang": "es",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "Humanoide × Influencia mental"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T18:19:03.554Z"
     }
   ]
 }
