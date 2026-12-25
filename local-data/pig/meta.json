@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-18T16:13:42.256Z",
+  "lastUpdated": "2026-12-25T13:23:09.327Z",
   "language": "pig",
   "totalCount": 71,
   "status": "completed",
-  "duration": 75,
+  "duration": 44,
   "statistics": {
     "translated": 71,
     "untranslated": 0,
