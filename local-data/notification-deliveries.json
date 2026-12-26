@@ -9508,6 +9508,56 @@
       "startedAt": "2026-12-26T11:42:25.406Z",
       "messageName": "projects/scpjp-reader-stg/messages/162162993754639403",
       "sentAt": "2026-12-26T11:42:27.333Z"
+    },
+    {
+      "id": "zh-tr/2026-12-26",
+      "lang": "zh-tr",
+      "window": "2026-12-26",
+      "items": [
+        {
+          "itemId": "scp-series-zh-348",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-zh-370",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-zh-746",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-zh-834",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-zh-963",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-4585",
+          "titleJP": "就只是個漢堡"
+        },
+        {
+          "itemId": "scp-series-zh-513",
+          "titleJP": "《第II版誤傳部新進人員測驗》"
+        },
+        {
+          "itemId": "scp-series-9178",
+          "titleJP": "[ACCESS DENIED]"
+        },
+        {
+          "itemId": "scp-series-9426",
+          "titleJP": "[ACCESS DENIED]"
+        },
+        {
+          "itemId": "scp-series-9635",
+          "titleJP": "[ACCESS DENIED]"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-26T11:42:25.406Z"
     }
   ]
 }
