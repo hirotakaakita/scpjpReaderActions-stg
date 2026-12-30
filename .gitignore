@@ -37,3 +37,8 @@ partial-data/
 /.board-*.cjs
 __pycache__/
 *.py[cod]
+
+# Retired catalogs and temporary recovery copies
+/local-data/mobile-v1/
+/local-data/mobile-v2/
+/local-data/related-documents-v2/

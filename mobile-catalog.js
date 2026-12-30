@@ -50,10 +50,10 @@ function validateTagLabels(catalog, language) {
   }
 }
 
-function generateCatalogChannel(input, output, includeAdditional, sourceDirectory = 'related-documents', enrichTranslations = true, normalizeSeries = false) {
+function generateCatalogChannel(input, output) {
   const reports = [];
-  const additionalFile = path.join(input, sourceDirectory, 'catalog.json');
-  const additional = !includeAdditional ? null : fs.existsSync(`${additionalFile}.gz`) ? JSON.parse(zlib.gunzipSync(fs.readFileSync(`${additionalFile}.gz`))) :
+  const additionalFile = path.join(input, 'related-documents', 'catalog.json');
+  const additional = fs.existsSync(`${additionalFile}.gz`) ? JSON.parse(zlib.gunzipSync(fs.readFileSync(`${additionalFile}.gz`))) :
     fs.existsSync(additionalFile) ? JSON.parse(fs.readFileSync(additionalFile)) : null;
   if (additional && (additional.schemaVersion !== 1 || !Array.isArray(additional.data) || additional.totalCount !== additional.data.length || !Number.isFinite(Date.parse(additional.timestamp)))) throw Error('Invalid additional document catalog');
   const dictionaryFile = path.join(input, '..', 'tag-dictionary.json');
@@ -66,7 +66,7 @@ function generateCatalogChannel(input, output, includeAdditional, sourceDirector
     if (!translations.has(id)) translations.set(id, new Set());
     translations.get(id).add(language);
   }
-  if (includeAdditional && enrichTranslations) {
+  {
     const translationRows = [];
     for (const language of Object.keys(LANGUAGES)) {
       const file = path.join(input, language, 'scp-data.json');
@@ -98,7 +98,7 @@ function generateCatalogChannel(input, output, includeAdditional, sourceDirector
     const pageUrls = new Set(source.data.map(r => normalize(r.isTranslatedJP !== false && r.urlJP ? r.urlJP : r.urlEN)?.url));
     const documents = (additional?.data || []).filter(r => r.language === language && !pageUrls.has(r.url) && !ids.has(r.itemId)).map(original => {
       // Classify raw branch/type evidence before localizeTags hides those tags.
-      const r=includeAdditional&&enrichTranslations?reclassifyScpArticle({...original,urlJP:original.url},reservedByLanguage.get(language)):original;
+      const r=reclassifyScpArticle({...original,urlJP:original.url},reservedByLanguage.get(language));
       return ({
       itemId: r.itemId, titleJP: r.title, urlJP: r.url, isTranslatedJP: true,
       extractedFrom: r.pageType, pageType: r.pageType, contentType: r.contentType,
@@ -112,17 +112,17 @@ function generateCatalogChannel(input, output, includeAdditional, sourceDirector
     });});
     for (const row of documents) {
       const validId = row.itemId.startsWith('document-') || /^(?:scp-series-|joke-scps-|scp-(?:[a-z]+-)?ex-)[a-z0-9][a-z0-9_.-]*$/.test(row.itemId);
-      if (!validId || (!enrichTranslations&&ids.has(row.itemId)) || REQUIRED_STRINGS.some(k => typeof row[k] !== 'string') || !row.titleJP || !Number.isFinite(Date.parse(row.lastUpdated)) || !normalize(row.urlJP)) throw Error(`Invalid additional article: ${row.itemId}`);
+      if (!validId || REQUIRED_STRINGS.some(k => typeof row[k] !== 'string') || !row.titleJP || !Number.isFinite(Date.parse(row.lastUpdated)) || !normalize(row.urlJP)) throw Error(`Invalid additional article: ${row.itemId}`);
       ids.add(row.itemId);
     }
     delivery.data.push(...documents);
-    if (includeAdditional && enrichTranslations) delivery.data = delivery.data.map(row => ({
+    delivery.data = delivery.data.map(row => ({
       ...reclassifyScpArticle(row, reservedByLanguage.get(language)),
       tags:restoreTagLabels(row.tags || [], language, dictionary, tagIndex, row.tagLabels),
     }));
-    if (includeAdditional && enrichTranslations) validateTagLabels(delivery, language);
-    if(includeAdditional&&enrichTranslations)delivery.data=require('./article-metadata').deduplicateReclassifiedArticles(delivery.data);
-    if (includeAdditional && enrichTranslations) for (const row of delivery.data) {
+    validateTagLabels(delivery, language);
+    delivery.data=require('./article-metadata').deduplicateReclassifiedArticles(delivery.data);
+    for (const row of delivery.data) {
       row.translatedLanguages = [...new Set([
         ...(row.translatedLanguages || []), ...(translations.get(row.itemId) || []),
       ])].sort();
@@ -132,7 +132,7 @@ function generateCatalogChannel(input, output, includeAdditional, sourceDirector
     const directory = path.join(output, language), pointer = path.join(directory, 'manifest.json');
     const previousManifest = fs.existsSync(pointer) ? JSON.parse(fs.readFileSync(pointer)) : null;
     const previousFile = previousManifest?.fileName || null;
-    if(normalizeSeries){
+    {
       const corrections=[];
       for(const row of delivery.data){const source=normalizedSourceListing(row);if(source!==row.extractedFrom){row.extractedFrom=source;corrections.push(row);}}
       if(previousManifest){
@@ -152,8 +152,8 @@ function generateCatalogChannel(input, output, includeAdditional, sourceDirector
         else if(sourceTime<priorTime)delivery.timestamp=previousManifest.timestamp;
       }
     }
-    if(includeAdditional&&enrichTranslations)require('./catalog-classification-version').advanceClassificationTimestamp(delivery,path.join(output,language));
-    if (includeAdditional && enrichTranslations) {
+    require('./catalog-classification-version').advanceClassificationTimestamp(delivery,path.join(output,language));
+    {
       applyArrivalDates(delivery, readDelivery(path.join(output, language)));
     }
     const json = Buffer.from(JSON.stringify(delivery), 'utf8');
@@ -185,26 +185,19 @@ function generateCatalogChannel(input, output, includeAdditional, sourceDirector
 }
 
 function generateMobileV3Catalogs(input,output=path.join(input,'mobile-v3')){
-  return generateCatalogChannel(input,output,true,'related-documents',true,true);
+  return generateCatalogChannel(input, output);
 }
 
-function generateMobileCatalogs(input, output = path.join(input, 'mobile-v1')) {
-  // Keep the released app's endpoint and metadata contract unchanged.
-  const legacy = generateCatalogChannel(input, output, false);
-  const previous = generateCatalogChannel(input, path.join(path.dirname(output), 'mobile-v2'), true, 'related-documents-v2', false);
-  const extended = generateMobileV3Catalogs(input, path.join(path.dirname(output), 'mobile-v3'));
-  return [
-    ...legacy.map(report => ({ channel: 'mobile-v1', ...report })),
-    ...previous.map(report => ({ channel: 'mobile-v2', ...report })),
-    ...extended.map(report => ({ channel: 'mobile-v3', ...report })),
-  ];
+function generateMobileCatalogs(input, output = path.join(input, 'mobile-v3')) {
+  return generateMobileV3Catalogs(input, output)
+    .map(report => ({ channel: 'mobile-v3', ...report }));
 }
 
 if (require.main === module) {
   const input = path.resolve(process.argv[2] || path.join(__dirname, 'local-data'));
   const output = process.argv[3] && path.resolve(process.argv[3]);
   const catalogs = generateMobileCatalogs(input, output);
-  const researchBoard = require('./research-board/catalog').generateResearchBoard(input, path.join(path.dirname(output || path.join(input, 'mobile-v1')), 'mobile-v3'));
+  const researchBoard = require('./research-board/catalog').generateResearchBoard(input, output || path.join(input, 'mobile-v3'));
   console.log(JSON.stringify({catalogs, researchBoard}, null, 2));
 }
 module.exports = { mobileCatalog, generateMobileCatalogs, generateMobileV3Catalogs, normalizedSourceListing, validateTagLabels };
