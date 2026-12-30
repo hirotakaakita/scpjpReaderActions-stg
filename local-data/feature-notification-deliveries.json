@@ -272,6 +272,20 @@
       "startedAt": "2026-12-30T12:22:04.310Z",
       "messageName": "projects/scpjp-reader-stg/messages/7223222955075663564",
       "sentAt": "2026-12-30T12:22:05.919Z"
+    },
+    {
+      "id": "vn/2026-12-30",
+      "lang": "vn",
+      "window": "2026-12-30",
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Có tri giác × Thù địch"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-30T12:22:04.310Z"
     }
   ]
 }
