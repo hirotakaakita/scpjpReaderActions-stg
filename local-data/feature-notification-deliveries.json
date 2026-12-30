@@ -256,6 +256,20 @@
       "startedAt": "2026-12-23T18:19:03.554Z",
       "messageName": "projects/scpjp-reader-stg/messages/3276874489597056890",
       "sentAt": "2026-12-23T18:19:35.993Z"
+    },
+    {
+      "id": "th/2026-12-30",
+      "lang": "th",
+      "window": "2026-12-30",
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "มีสติปัญญา × เป็นปรปักษ์"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-30T12:22:04.310Z"
     }
   ]
 }
