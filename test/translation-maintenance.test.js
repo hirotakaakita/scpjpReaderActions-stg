@@ -18,6 +18,7 @@ test('review retry only includes collected pages',()=>{
  n[8]='other';n[13]=[['jp',url,'test-page']];
  const result=selectTargets({nodes:[n],identityReview:[{url,original:'https://scp-jp.wikidot.com/unseen'}]});
  assert.deepEqual(result.pages.map(p=>p.url),[url]);
+ assert.deepEqual(selectTargets({nodes:[n],identityReview:[{url}],hiddenRetiredPageUrls:[url]}).pages,[]);
 });
 test('localize fallback labels without changing a custom label or tag ID',()=>{
  const dict=readDictionary(path.join(__dirname,'../tag-dictionary.json'));

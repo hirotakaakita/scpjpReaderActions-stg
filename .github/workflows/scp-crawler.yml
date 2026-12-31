@@ -361,6 +361,15 @@ jobs:
           node refresh-weekly-features.js
           node research-board/validate.js
           node tool/audit-research-board-identities.js --output partial-data/research-board-identity-audit.json
+          node tool/audit-translations.js
+
+      - name: Save ranked translation and identity review queue
+        uses: actions/upload-artifact@v7
+        with:
+          name: translation-review
+          path: partial-data/translation-review.json
+          if-no-files-found: error
+          retention-days: 14
 
       # Compare against the latest master acquired after entering the publish lock.
       - name: Test notification queue preparation

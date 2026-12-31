@@ -6,10 +6,11 @@ const {native}=require('./translation-identities');
 const {fetchRecord}=require('../related-documents');
 // Restrict requests to pages already present in the published board.
 function selectTargets(board, sources = new Map()){
+ const retired = new Set(board.hiddenRetiredPageUrls || []);
  const members = new Map();
  for (const n of board.nodes) for (const [,url] of n[13]) {
    const page = normalizePage(url);
-   if (page) members.set(page.url, page);
+   if (page && !retired.has(page.url)) members.set(page.url, page);
  }
  const reviews = new Set();
  for (const row of board.identityReview || []) {
@@ -32,7 +33,7 @@ function selectTargets(board, sources = new Map()){
    if (reviews.has(page.url) || (record?.authors?.length && !record.originalAuthors?.length &&
        !record.assetAuthors?.length && !record.translators?.length)) targets.set(page.url,page);
  }
- return {candidateNodes,reviews,pages:[...targets.values()].filter(Boolean).sort((a,b)=>a.url.localeCompare(b.url,'en'))};
+ return {candidateNodes,reviews,pages:[...targets.values()].filter(p=>p && !retired.has(p.url)).sort((a,b)=>a.url.localeCompare(b.url,'en'))};
 }
 async function refresh({root=path.join(__dirname,'..'),language=null,maxRequests=5000,maxDurationMs=1800000,intervalMs=500,concurrency=6,request,retryFailures=false,force=false}={}){
  if(!Number.isInteger(maxRequests)||maxRequests<0||maxRequests>10000||maxDurationMs<=0||intervalMs<0||!Number.isInteger(concurrency)||concurrency<1||concurrency>8)throw Error('Invalid identity refresh limits');
