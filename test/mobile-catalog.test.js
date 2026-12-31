@@ -183,3 +183,20 @@ test('mobile-v3 repairs retained ID-only tag labels and keeps reader keys stable
   generateMobileCatalogs(input);
   assert.equal(fs.readFileSync(path.join(input,'mobile-v3/cn/manifest.json'),'utf8'),manifest);
 });
+
+test('a label-only change refreshes installed catalogs exactly once', t => {
+  const input = fs.mkdtempSync(path.join(os.tmpdir(), 'catalog-translation-'));
+  t.after(() => fs.rmSync(input, {recursive:true,force:true}));
+  const dir = path.join(input, 'jp'), source = catalog();
+  fs.mkdirSync(dir);
+  fs.writeFileSync(path.join(dir,'meta.json'),JSON.stringify({lastUpdated:source.timestamp,totalCount:1}));
+  function publish(label) {
+    source.data[0].tags = [{id:'example',label}];
+    fs.writeFileSync(path.join(dir,'scp-data.json'),JSON.stringify(source));
+    generateMobileV3Catalogs(input);
+    return JSON.parse(fs.readFileSync(path.join(input,'mobile-v3/jp/manifest.json')));
+  }
+  const a = publish('example'), b = publish('例');
+  assert.ok(Date.parse(b.timestamp)>Date.parse(a.timestamp));
+  assert.deepEqual(publish('例'),b);
+});

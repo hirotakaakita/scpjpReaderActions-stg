@@ -154,7 +154,14 @@ function generateCatalogChannel(input, output) {
     }
     require('./catalog-classification-version').advanceClassificationTimestamp(delivery,path.join(output,language));
     {
-      applyArrivalDates(delivery, readDelivery(path.join(output, language)));
+      const prior = readDelivery(path.join(output, language));
+      applyArrivalDates(delivery, prior);
+      // A translation-only update does not advance the upstream wiki date.
+      if (prior && Date.parse(delivery.timestamp) <= Date.parse(prior.timestamp)) {
+        delivery.timestamp = JSON.stringify(delivery.data) === JSON.stringify(prior.data)
+          ? prior.timestamp
+          : new Date(Math.max(Date.now(), Date.parse(prior.timestamp) + 1)).toISOString();
+      }
     }
     const json = Buffer.from(JSON.stringify(delivery), 'utf8');
     const compressed = zlib.gzipSync(json, { level: 9 });
