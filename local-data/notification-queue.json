@@ -391,21 +391,8 @@
       "lastSentWindow": "2026-12-19"
     },
     "th": {
-      "items": [
-        {
-          "itemId": "scp-series-9082",
-          "titleJP": "ไลฟ์จากห้องแดง"
-        },
-        {
-          "itemId": "scp-series-th-172",
-          "titleJP": "SCP-172-TH"
-        },
-        {
-          "itemId": "scp-series-8557",
-          "titleJP": "อีกแล้วรึนาร์ซิสซัส?"
-        }
-      ],
-      "lastSentWindow": "2026-11-08"
+      "items": [],
+      "lastSentWindow": "2027-01-02"
     },
     "ua": {
       "items": [],
@@ -628,5 +615,5 @@
       "lastSentWindow": "2026-11-08"
     }
   },
-  "updatedAt": "2026-12-27T00:10:22.763Z"
+  "updatedAt": "2027-01-02T12:34:30.914Z"
 }
