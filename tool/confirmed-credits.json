@@ -1,0 +1,471 @@
+[
+  {
+    "url": "https://scp-wiki-cn.wikidot.com/scp-8779",
+    "before": [
+      "SrGunk"
+    ],
+    "authors": [
+      "PoufyPoufson"
+    ],
+    "reason": "旧版の翻訳。現行の同番号作品とは著者が異なる"
+  },
+  {
+    "url": "https://scp-wiki-cn.wikidot.com/scp-cn-3612",
+    "before": [
+      "CaroyalKKaia",
+      "Dr Hormress",
+      "Kcorena",
+      "Meltyland Nightmare",
+      "Odeo",
+      "REMONber",
+      "Re_spectators",
+      "Rye Travis",
+      "Sirius Dawn",
+      "Sylvia_Blank",
+      "wlft"
+    ],
+    "authors": [
+      "CaroyalKKaia",
+      "EMON-X",
+      "Kcorena",
+      "Meltyland Nightmare",
+      "Odeo",
+      "Re_spectators",
+      "Rye Travis",
+      "Sirius Dawn",
+      "wlft"
+    ],
+    "reason": "本文執筆・設定担当の名簿。挿画と版式は別枠"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-5580",
+    "before": [
+      "Gaffsey",
+      "Tufto"
+    ],
+    "authors": [
+      "Tufto"
+    ],
+    "reason": "Gaffsey は贈呈先"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-7992",
+    "before": [
+      "EstrellaYoshte"
+    ],
+    "authors": [
+      "Dysadron"
+    ],
+    "reason": "EstrellaYoshte はロゴ制作者"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-167-vn",
+    "before": [
+      "soidaudan"
+    ],
+    "authors": [
+      "KirQ"
+    ],
+    "reason": "soidaudan は画像制作者"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-150-vn",
+    "before": [
+      "WPthai",
+      "Spheria"
+    ],
+    "authors": [
+      "Rigball",
+      "WPthai"
+    ],
+    "reason": "本文の引用指定に共著者2名"
+  },
+  {
+    "url": "https://scp-wiki-cn.wikidot.com/scp-cn-789",
+    "before": [],
+    "authors": [
+      "Swred"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://scp-wiki-cn.wikidot.com/scp-cn-1688",
+    "before": [],
+    "authors": [
+      "Nightingale_FZ"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://fondationscp.wikidot.com/scp-646-fr",
+    "before": [],
+    "authors": [
+      "Aloices",
+      "macro_au_micro"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://scp-th.wikidot.com/scp-492-th",
+    "before": [],
+    "authors": [
+      "Twolight"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://scp-ukrainian.wikidot.com/scp-032-ua",
+    "before": [],
+    "authors": [
+      "firstattempt"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-136-vn",
+    "before": [],
+    "authors": [
+      "Cyclops777"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-096-vn",
+    "before": [],
+    "authors": [
+      "EstrellaYoshte"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-081-vn",
+    "before": [],
+    "authors": [
+      "Hmm-That weird"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-035-vn",
+    "before": [],
+    "authors": [
+      "Dept"
+    ],
+    "reason": "支部原文の著者欄・引用指定"
+  },
+  {
+    "url": "https://scp-jp.wikidot.com/scp-6269",
+    "translator": "Witherite",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scp-cs.wikidot.com/scp-6819",
+    "translator": "Polymera",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scp-cs.wikidot.com/scp-2075",
+    "translator": "VnnnVnnn",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scp-cs.wikidot.com/scp-3814",
+    "translator": "Utylike",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scp-cs.wikidot.com/scp-084-cs",
+    "translator": "Utylike",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scp-wiki-de.wikidot.com/scp-030",
+    "translator": "Panflam2345678",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scpko.wikidot.com/scp-7340",
+    "translator": "LR0725",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scpko.wikidot.com/scp-6482",
+    "translator": "Nareum",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scpko.wikidot.com/scp-1061",
+    "translator": "LR0725",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scp-wiki-cn.wikidot.com/scp-206",
+    "translator": "MScarlet",
+    "reason": "支部記事の翻訳者欄"
+  },
+  {
+    "url": "https://scp-hu.wikidot.com/scp-066",
+    "translator": "Dr WeirdGuy",
+    "reason": "Translator 欄"
+  },
+  {
+    "url": "https://scp-hu.wikidot.com/scp-131",
+    "translator": "Mr_Xarxes",
+    "reason": "Translator 欄"
+  },
+  {
+    "url": "https://scp-jp.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-wiki.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-wiki-cn.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://lafundacionscp.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://fondazionescp.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scpko.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scpfoundation.net/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-pl.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-pt-br.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "Jack Waltz"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-009-j",
+    "source": "https://scp-wiki.wikidot.com/scp-009-j",
+    "before": [
+      "CityToast",
+      "Jack Waltz",
+      "S D Locke",
+      "TheeSherm"
+    ],
+    "authors": [
+      "DrBerggren"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://fondationscp.wikidot.com/scp-2300",
+    "source": "https://scp-wiki.wikidot.com/scp-2300",
+    "before": [
+      "matsuri_ht",
+      "TwistedGears"
+    ],
+    "authors": [
+      "TwistedGears"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-jp.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-wiki.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-wiki-cn.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://fondationscp.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://fondazionescp.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scpko.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scpfoundation.net/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-pl.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-pt-br.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-7000",
+    "source": "https://scp-wiki.wikidot.com/scp-7000",
+    "before": [
+      "HarryBlank",
+      "TwistedGears"
+    ],
+    "authors": [
+      "HarryBlank"
+    ],
+    "reason": "英語原文の引用指定と素材別クレジットを照合。画像担当を分離"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-6354",
+    "translator": "Ronin (TIme Samurai)",
+    "reason": "公開ライセンス欄の表記を確認"
+  },
+  {
+    "url": "https://scp-vn.wikidot.com/scp-4402",
+    "translator": "Kequios^2",
+    "reason": "公開ライセンス欄の表記を確認"
+  }
+]

@@ -1,0 +1,68 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>SCP Reader ｜ 人物マスタ確認</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f4;color:#1e3034;font:14px/1.6 "Yu Gothic UI",Meiryo,sans-serif}header{background:#162f35;color:white;padding:17px 4vw;display:flex;align-items:center;gap:18px}header b{letter-spacing:.11em;font:700 15px monospace}header small{margin-left:auto;color:#ccece7}h1{font-size:22px;margin:0}main{max-width:1560px;margin:auto;padding:20px 3vw}nav,footer,.line{display:flex;gap:9px;align-items:center;flex-wrap:wrap}nav{margin:14px 0}button,input,select{background:white;border:1px solid #ced8da;color:inherit;font:inherit;border-radius:7px;padding:8px 11px}input{flex:1;min-width:190px}button,select{cursor:pointer}button:hover,a:hover{color:#007668}button:disabled{opacity:.4;cursor:default}section{display:grid;grid-template-columns: minmax(390px,46%) 1fr;gap:16px}article,aside{background:white;border:1px solid #d9e1e2;border-radius:12px;overflow:hidden}article{padding:22px;max-height:72vh;overflow:auto}#list{max-height:59vh;overflow:auto}.person{border:0;border-bottom:1px solid #edf1f2;border-radius:0;width:100%;display:grid;grid-template-columns:38px 1fr 60px 60px;text-align:left;align-items:center;gap:10px;padding:10px 16px}.person span,.person strong{overflow-wrap:anywhere}.person strong{text-align:right;font-variant-numeric:tabular-nums}.selected{background:#e2f4ef;box-shadow:inset 4px 0 #087967}img,.photo{width:36px;height:36px;border-radius:8px;object-fit:cover;background:#edf0f1}.photo{display:grid;place-items:center;color:#789;font-size:11px}small,.muted{color:#5d7379}#head,footer{background:#f6f8f8;padding:10px 16px}footer{justify-content:center}a{color:#006e67;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}h2{margin:0;overflow-wrap:anywhere;font-size:22px}hr{border:none;border-top:1px solid #e2e7e9;margin:16px 0}.pill{background:#e6f2ef;color:#126253;font-size:12px;padding:3px 8px;border-radius:5px}.flag{background:#fff1d8;color:#80530e}.record{padding:12px 0;border-bottom:1px solid #e5eaeb;overflow-wrap:anywhere}.record b{margin-right:9px}#summary b{font-size:18px;color:#086e61}#summary{word-spacing:4px}.detail{min-width:0;flex:1}#who{align-items:start}#who img,#who .photo{width:88px;height:88px;object-fit:contain;border-radius:12px}#who img{cursor:zoom-in}p{margin:7px 0}.num{font-variant-numeric:tabular-nums}.hint{margin:14px 0;font-size:12px}.name{font-weight:600}#filterArticle{width:100%}@media(max-width:840px){section{display:block}article{margin-top:14px}#list{max-height:35vh}header{flex-wrap:wrap}header small{display:none}.person{grid-template-columns:36px 1fr 42px 42px;padding:8px}main{padding:14px}}
+</style>
+<header><b>SCP READER</b><h1>人物マスタ</h1><small>STG　／　目視確認用</small></header>
+<main><div id="summary"></div>
+<nav><select id="branch" aria-label="支部"></select><select id="role" aria-label="役割"><option value="">すべての役割</option><option value="author">著者</option><option value="translator">翻訳者</option><option value="both">両方</option></select><select id="check" aria-label="確認項目"><option value="">確認項目すべて</option><option>名前のみ</option><option>別表記</option><option>画像URLなし</option><option>退会済み</option><option>同じ記事で両役</option><option>作品一覧で翻訳を照合</option></select><input type="search" id="query" placeholder="人物名・ID・SCP番号・記事タイトル" aria-label="検索"><button id="clear">リセット</button></nav>
+<section><aside><div id="head" class="person"><span></span><b>人物名</b><strong>著者</strong><strong>翻訳</strong></div><div id="list"></div><footer><button id="prev">前へ</button><span id="count"></span><button id="next">次へ</button></footer></aside><article id="detail"></article></section>
+<p class="muted hint">件数は支部ごとの記事URL単位です。名前のみの仮登録は出典サイトごとに分けています。画像は配信元の既定画像を含みます。外部画像や原文の表示には通信が必要です。</p></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),norm=s=>s.normalize('NFKC').toLowerCase();
+const link=(url,text)=>/^https?:\/\//.test(url||'')?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(text)+' ↗</a>':'';
+const img=u=>u.avatarUrl?'<img loading="lazy" referrerpolicy="no-referrer" src="'+esc(u.avatarUrl)+'" alt="" onerror="this.replaceWith(document.createTextNode(\'読込不可\'))">':'<span class="photo">なし</span>';
+const labels={jp:'日本',en:'英語',cn:'中国',ko:'韓国',fr:'フランス',cs:'チェコ',pl:'ポーランド',de:'ドイツ',ru:'ロシア',it:'イタリア',es:'スペイン','zh-tr':'繁体字中国語',int:'国際',th:'タイ',vn:'ベトナム',ua:'ウクライナ',pt:'ポルトガル語'};
+const types={initialTranslationCredit:'初版の翻訳者欄',reversePortfolio:'担当作品一覧と投稿者を照合',renderedLicense:'公開ページの翻訳ライセンス欄',reviewedByline:'確認済みのクレジット',reviewedPortfolio:'確認済みの翻訳作品一覧',reviewedDiscussion:'翻訳クレジットのある投稿',portfolio:'投稿者と作者ページが一致',originalCredit:'原文クレジット',direct:'記事クレジット',licenseCitation:'原文の引用指定',originalAuthor:'原文の著者記録',workCredit:'他支部で照合',ruOriginal:'ロシア支部の原文',confirmedOriginal:'原文と著者記録が一致',sourceCredit:'原稿の著者欄',articleByline:'記事の署名',partialOriginal:'記名された共著者',nordicOriginal:'原文参照',liveCredit:'記事クレジット',page:'記事の翻訳者記録',localByline:'記事の訳者欄',localTranslatorRole:'翻訳者として記録',portfolioLink:'投稿者と翻訳作品リンクが一致',translationList:'投稿者と自動生成の翻訳一覧が一致'};
+const all=data.articles,users=data.people,byId=new Map(users.map(p=>[p.id,p])),size=40;
+$('branch').innerHTML='<option value="">全支部</option>'+data.branches.map(b=>'<option value="'+b+'">'+esc(labels[b]||b.toUpperCase())+' ('+b+')</option>').join('');
+for(const p of all)p.search=norm(p.title+' '+p.url);
+let result=[],start=0,chosen='';
+function filter(){
+ const site=$('branch').value,role=$('role').value,q=norm($('query').value.trim()),flag=$('check').value;
+ result=[];let authors=0,trans=0;
+ for(const u of users){
+ const personMatch=!q||norm([u.name,u.id,...u.aliases].join(' ')).includes(q);
+ const matches=i=>(!site||all[i].branch===site)&&(personMatch||all[i].search.includes(q));
+ const a=u.author.filter(matches),t=u.translator.filter(matches);
+ if(!a.length&&!t.length||role==='author'&&!a.length||role==='translator'&&!t.length||role==='both'&&(!a.length||!t.length))continue;
+ if(flag&&(flag==='作品一覧で翻訳を照合'?!t.some(i=>(all[i].translatorEvidence?.profile||all[i].translatorBasis==="reviewedPortfolio")):!u.review.includes(flag)))continue;
+
+ result.push({u,a,t,personMatch});authors+=!!a.length;trans+=!!t.length;
+ }
+ result.sort((x,y)=>(role!=='translator'?y.a.length-x.a.length:0)+(role!=='author'?y.t.length-x.t.length:0));
+ $('summary').innerHTML='該当 <b>'+result.length.toLocaleString()+'</b> 人　 著者 '+authors.toLocaleString()+' 人　 翻訳者 '+trans.toLocaleString()+' 人　 両方 '+(authors+trans-result.length).toLocaleString()+' 人';
+ start=0;showPage();
+}
+function showPage(){
+ $('list').innerHTML=result.slice(start,start+size).map(({u,a,t},j)=>'<button class="person" data-i="'+(start+j)+'">'+img(u)+'<span class="name">'+esc(u.name)+(u.review.includes('名前のみ')?' <small>仮登録</small>':'')+'</span><strong>'+a.length+'</strong><strong>'+t.length+'</strong></button>').join('');
+ $('list').scrollTop=0;$('prev').disabled=!start;$('next').disabled=start+size>=result.length;
+ $('count').textContent=result.length?(start+1)+' – '+Math.min(start+size,result.length)+' / '+result.length:'該当なし';
+ select(start);
+}
+function select(i){
+ const item=result[i],detail=$('detail');detail.scrollTop=0;
+ document.querySelectorAll('#list button').forEach(b=>b.classList.toggle('selected',+b.dataset.i===i));
+ if(!item){detail.textContent='条件に一致する人物はいません。';return}
+ const {u,a,t}=item;
+ detail.innerHTML='<div id="who" class="line">'+img(u)+'<div class="detail"><h2>'+esc(u.name)+'</h2><small>'+esc(u.id)+'</small></div></div><p class="line">'+link(u.profileUrl,'プロフィール')+' '+link(u.avatarUrl,'画像URL')+'</p><div class="line">'+u.review.map(r=>'<span class="pill flag">'+esc(r)+'</span>').join('')+'</div>'+(u.aliases.length?'<p>別表記　'+esc(u.aliases.join(' / '))+'</p>':'')+'<hr><div class="line"><select id="articleRole"><option value="">担当記事すべて</option><option value="a">著者 '+a.length+' 件</option><option value="t">翻訳 '+t.length+' 件</option></select><input id="filterArticle" type="search" placeholder="この人物の記事を検索"></div><div id="records"></div>';
+ function render(){
+ const r=$('articleRole').value,q=norm($('filterArticle').value),indices=[...new Set(r==='a'?a:r==='t'?t:[...a,...t])].filter(j=>all[j].search.includes(q));
+ let offset=0;const box=$('records');box.textContent='';
+ function more(){for(const j of indices.slice(offset,offset+40)){
+ const p=all[j],el=document.createElement('div');el.className='record';
+ const roles=[['著者',p.authorIds,p.authorBasis,p.authorSources],['翻訳',p.translatorIds,p.translatorBasis,p.translatorEvidence?[p.translatorEvidence.profile||p.translatorEvidence.source]:[]]];
+ el.innerHTML='<b>'+esc(p.branch.toUpperCase())+'</b>'+link(p.url,p.url.split('/').pop().toUpperCase())+' '+esc(p.title)+roles.filter(([,ids])=>ids.includes(u.id)).map(([name,ids,basis,sources])=>'<div><span class="pill">'+name+' '+p.confidence[name==='著者'?'author':'translator'][u.id]+'</span> '+esc(p.support?.[name==='著者'?'author':'translator']?.[u.id]?.kind?.startsWith('forum')?'議論ページで照合':p.support?.[name==='著者'?'author':'translator']?.[u.id]?'編集履歴で照合':types[basis]||basis)+' '+[...new Set([...(sources||[]),p.support?.[name==='著者'?'author':'translator']?.[u.id]?.link])].filter(url=>url&&url!==p.url).map((url,n)=>link(url,'根拠'+(n+1))).join(' ')+'</div>'+(ids.length>1?'<small>共同担当　'+esc(ids.filter(k=>k!==u.id).map(k=>byId.get(k).name).join('、'))+'</small>':'')).join('');
+ box.append(el);
+ }offset+=40;if(offset<indices.length){const b=document.createElement('button');b.textContent='さらに表示（残り'+(indices.length-offset)+'件）';b.onclick=()=>{b.remove();more()};box.append(b)}}
+ if(indices.length)more();else box.textContent='該当記事なし';
+ }
+ const photo=detail.querySelector('#who img');if(photo)photo.onclick=()=>window.open(u.avatarUrl,'_blank','noopener,noreferrer');
+ const q=norm($('query').value.trim());if(q&&!item.personMatch)$('filterArticle').value=q;
+ $('filterArticle').oninput=render;$('articleRole').onchange=render;render();
+}
+$('list').onclick=e=>{const b=e.target.closest('button');if(b)select(+b.dataset.i)};
+$('prev').onclick=()=>{start-=size;showPage()};$('next').onclick=()=>{start+=size;showPage()};
+for(const k of ['branch','role','check'])$(k).onchange=filter;
+$('query').oninput=filter;$('clear').onclick=()=>{for(const k of ['branch','role','check','query'])$(k).value='';filter()};filter();
+</script></html>
