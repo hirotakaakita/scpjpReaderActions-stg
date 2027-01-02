@@ -10100,8 +10100,10 @@
         }
       ],
       "attempts": 1,
-      "status": "sending",
-      "startedAt": "2027-01-02T12:34:30.914Z"
+      "status": "sent",
+      "startedAt": "2027-01-02T12:34:30.914Z",
+      "messageName": "projects/scpjp-reader-stg/messages/4495612618600847842",
+      "sentAt": "2027-01-02T12:34:36.950Z"
     }
   ]
 }
