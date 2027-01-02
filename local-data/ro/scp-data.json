@@ -1,7 +1,7 @@
 {
   "totalCount": 17,
   "language": "ro",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.363Z",
   "duration": 11,
   "status": "completed",
   "statistics": {
@@ -1081,5 +1081,6 @@
       "descriptionContentSha256": "f7765c674293d89ce08262f6c11241114ffac37172fe744da35c0d536dacdf54"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["name:scp-wiki.wikidot.com:xian","Xian"],["wikidot:231165","deusprogrammer",1],["name:scp-wiki.wikidot.com:itifamco","ITIFAMCO"],["wikidot:453417","Dr Dan",1],["wikidot:175861","Moto42",1],["wikidot:172464","Dr Gears",1],["wikidot:222125","snorlison",1],["wikidot:860737","Seibai",1]],"articles":{"scp-romanian.wikidot.com/scp-002":[{},{},"unknown"],"scp-romanian.wikidot.com/scp-003":[{"0":"A"},{}],"scp-romanian.wikidot.com/scp-004":[{"1":"A"},{}],"scp-romanian.wikidot.com/scp-005":[{},{},"unknown"],"scp-romanian.wikidot.com/scp-006":[{},{},"unknown"],"scp-romanian.wikidot.com/scp-007":[{},{},"unknown"],"scp-romanian.wikidot.com/scp-008":[{},{},"unknown"],"scp-romanian.wikidot.com/scp-012":[{"2":"A"},{}],"scp-romanian.wikidot.com/scp-096":[{"3":"A"},{}],"scp-romanian.wikidot.com/scp-173":[{"4":"A"},{}],"scp-romanian.wikidot.com/scp-409":[{"5":"A"},{}],"scp-romanian.wikidot.com/scp-500":[{"6":"A"},{}],"scp-romanian.wikidot.com/scp-871":[{"7":"A"},{}]}}
 }

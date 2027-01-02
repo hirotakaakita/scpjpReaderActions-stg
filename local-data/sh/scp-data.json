@@ -1,7 +1,7 @@
 {
   "totalCount": 22,
   "language": "sh",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.366Z",
   "duration": 14,
   "status": "completed",
   "statistics": {
@@ -1684,5 +1684,6 @@
       "descriptionContentSha256": "6d43f8d44f91ffaea5a1015f6ff11c13a2a4147cd103d6970f7bca91b4a311d4"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["name:scp-wiki.wikidot.com:xian","Xian"],["wikidot:231165","deusprogrammer",1],["wikidot:418890","Chameleon X",1],["wikidot:297842","Le Blue Dude",1],["wikidot:319589","Proxtown",1],["wikidot:213153","DrClef",1],["wikidot:571081","qntm",1],["wikidot:273148","CptBellman",1],["wikidot:175861","Moto42",1],["wikidot:172464","Dr Gears",1],["name:scp-wiki.wikidot.com:epic%20phail%20spy","Epic Phail Spy"],["wikidot:1500566","LurkD",1]],"articles":{"scp-sh.wikidot.com/scp-002":[{},{},"unknown"],"scp-sh.wikidot.com/scp-003":[{"0":"A"},{}],"scp-sh.wikidot.com/scp-004":[{"1":"A"},{}],"scp-sh.wikidot.com/scp-005":[{},{},"unknown"],"scp-sh.wikidot.com/scp-006":[{},{},"unknown"],"scp-sh.wikidot.com/scp-007":[{},{},"unknown"],"scp-sh.wikidot.com/scp-008":[{},{},"unknown"],"scp-sh.wikidot.com/scp-009":[{"2":"A"},{}],"scp-sh.wikidot.com/scp-010":[{"3":"A"},{}],"scp-sh.wikidot.com/scp-011":[{"4":"A"},{}],"scp-sh.wikidot.com/scp-048":[{"5":"A"},{}],"scp-sh.wikidot.com/scp-054":[{},{},"unknown"],"scp-sh.wikidot.com/scp-055":[{"6":"A","7":"A"},{}],"scp-sh.wikidot.com/scp-173":[{"8":"A"},{}],"scp-sh.wikidot.com/scp-447":[{"5":"A"},{}],"scp-sh.wikidot.com/scp-682":[{"9":"A","10":"A"},{}],"scp-sh.wikidot.com/scp-1471":[{"11":"A"},{}]}}
 }

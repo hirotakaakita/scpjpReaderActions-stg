@@ -1,7 +1,7 @@
 {
   "totalCount": 4,
   "language": "tok",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.376Z",
   "duration": 3,
   "status": "completed",
   "statistics": {
@@ -296,5 +296,6 @@
       "descriptionContentSha256": "a6daa4a54e6b9cfc4318edb402319d20acbd16b90ff7e1ec55b59dbf64924da4"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["wikidot:175861","Moto42",1],["wikidot:444273","Flah",1],["wikidot:1888434","djkaktus",1]],"articles":{"scp-tok.wikidot.com/scp-173":[{"0":"A"},{}],"scp-tok.wikidot.com/scp-426":[{"1":"A"},{}],"scp-tok.wikidot.com/scp-527":[{"2":"A"},{}]}}
 }

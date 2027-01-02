@@ -1,7 +1,7 @@
 {
   "totalCount": 7,
   "language": "da",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.324Z",
   "duration": 6,
   "status": "completed",
   "statistics": {
@@ -335,5 +335,6 @@
       "descriptionContentSha256": "5c29ddc9d687f288bc4317d5810655d8a6907e0dc678c72a36da0649b4585107"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["name:scp-wiki.wikidot.com:xian","Xian"],["name:scp-wiki.wikidot.com:dr.%20klein","Dr. Klein"],["wikidot:175861","Moto42",1]],"articles":{"scp-nd.wikidot.com/da:scp-002":[{},{},"unknown"],"scp-nd.wikidot.com/da:scp-003":[{"0":"A"},{}],"scp-nd.wikidot.com/da:scp-037":[{"1":"A"},{}],"scp-nd.wikidot.com/da:scp-173":[{"2":"A"},{}]}}
 }

@@ -1,7 +1,7 @@
 {
   "totalCount": 6,
   "language": "sga",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.365Z",
   "duration": 5,
   "status": "completed",
   "statistics": {
@@ -242,5 +242,6 @@
       "descriptionContentSha256": "5d02d64d60857dc0131459adec683189cef79acfc6f4cf7117784095440378ce"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["wikidot:175861","Moto42",1]],"articles":{"scp-sga.wikidot.com/scp-173":[{"0":"A"},{}]}}
 }

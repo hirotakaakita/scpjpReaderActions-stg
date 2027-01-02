@@ -1,7 +1,7 @@
 {
   "totalCount": 2,
   "language": "no",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.360Z",
   "duration": 2,
   "status": "completed",
   "statistics": {
@@ -78,5 +78,6 @@
       "descriptionContentSha256": "61fe7f913ddebf48e0217e38224242b309331a5a957c9aa4c9ef493616c6a96f"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["wikidot:9124963","StratosLilithFection",1]],"articles":{"scp-nd.wikidot.com/no:scp-007-nd":[{"0":"A"},{}]}}
 }

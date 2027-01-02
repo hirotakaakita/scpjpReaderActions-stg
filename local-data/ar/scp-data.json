@@ -1,7 +1,7 @@
 {
   "totalCount": 29,
   "language": "ar",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.320Z",
   "duration": 19,
   "status": "completed",
   "statistics": {
@@ -1551,5 +1551,6 @@
       "descriptionContentSha256": "8bcb86312ccc6377e44076434da87fc8791898b36dde01668eefd5c5ff419de6"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["wikidot:231165","deusprogrammer",1],["name:scp-wiki.wikidot.com:sam%20swicegood%20(citytoast)","Sam Swicegood (CityToast)"],["name:scp-wiki.wikidot.com:epic%20phail%20spy","Epic Phail Spy"],["wikidot:172549","Kain Pathos Crow",1],["wikidot:172464","Dr Gears",1],["wikidot:334454","Aelanna",1],["wikidot:175861","Moto42",1],["wikidot:399224","Chungy McBungy",1],["wikidot:224440","AdminBright",1],["wikidot:280930","NerfJihad",1],["wikidot:1357593","MkfShard",1],["wikidot:323478","Sorts",1],["wikidot:4275444","faminepulse",1],["wikidot:1346681","DrBerggren",1]],"articles":{"scp-ar.wikidot.com/scp-002":[{},{},"unknown"],"scp-ar.wikidot.com/scp-004":[{"0":"A"},{}],"scp-ar.wikidot.com/scp-005":[{},{},"unknown"],"scp-ar.wikidot.com/scp-006":[{},{},"unknown"],"scp-ar.wikidot.com/scp-008":[{},{},"unknown"],"scp-ar.wikidot.com/scp-017":[{"1":"A"},{}],"scp-ar.wikidot.com/scp-018":[{"2":"A"},{}],"scp-ar.wikidot.com/scp-035":[{"3":"A"},{}],"scp-ar.wikidot.com/scp-043":[{},{},"unknown"],"scp-ar.wikidot.com/scp-053":[{"4":"A"},{}],"scp-ar.wikidot.com/scp-069":[{"5":"A"},{}],"scp-ar.wikidot.com/scp-073":[{"3":"A"},{}],"scp-ar.wikidot.com/scp-076":[{"3":"A"},{}],"scp-ar.wikidot.com/scp-104":[{"4":"A"},{}],"scp-ar.wikidot.com/scp-106":[{"4":"A"},{}],"scp-ar.wikidot.com/scp-173":[{"6":"A"},{}],"scp-ar.wikidot.com/scp-203":[{"7":"A"},{}],"scp-ar.wikidot.com/scp-293":[{"4":"A"},{}],"scp-ar.wikidot.com/scp-321":[{"8":"B"},{}],"scp-ar.wikidot.com/scp-485":[{"9":"A"},{}],"scp-ar.wikidot.com/scp-914":[{"4":"A"},{}],"scp-ar.wikidot.com/scp-1129":[{"10":"A"},{}],"scp-ar.wikidot.com/scp-1370":[{"11":"A"},{}],"scp-ar.wikidot.com/scp-1535":[{"12":"A"},{}],"scp-ar.wikidot.com/scp-1784":[{"13":"A"},{}]}}
 }

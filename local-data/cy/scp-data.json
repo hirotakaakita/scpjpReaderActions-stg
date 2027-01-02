@@ -1,7 +1,7 @@
 {
   "totalCount": 8,
   "language": "cy",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.323Z",
   "duration": 6,
   "status": "completed",
   "statistics": {
@@ -427,5 +427,6 @@
       "descriptionContentSha256": "d564a78cbd037dc5002f8ae990fe1a312c4154d186d40bd98e41c4e277a1af95"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["wikidot:453417","Dr Dan",1],["wikidot:175861","Moto42",1],["wikidot:362199","Soulbane",1],["wikidot:213153","DrClef",1],["wikidot:1888434","djkaktus",1],["wikidot:4275444","faminepulse",1]],"articles":{"scp-cy.wikidot.com/scp-007":[{},{},"unknown"],"scp-cy.wikidot.com/scp-096":[{"0":"A"},{}],"scp-cy.wikidot.com/scp-173":[{"1":"A"},{}],"scp-cy.wikidot.com/scp-198":[{"2":"A"},{}],"scp-cy.wikidot.com/scp-297":[{"3":"A"},{}],"scp-cy.wikidot.com/scp-527":[{"4":"A"},{}],"scp-cy.wikidot.com/scp-1535":[{"5":"A"},{}]}}
 }

@@ -156,9 +156,11 @@ function generateCatalogChannel(input, output) {
     {
       const prior = readDelivery(path.join(output, language));
       applyArrivalDates(delivery, prior);
+      if (source.credits) delivery.credits = source.credits;
       // A translation-only update does not advance the upstream wiki date.
       if (prior && Date.parse(delivery.timestamp) <= Date.parse(prior.timestamp)) {
-        delivery.timestamp = JSON.stringify(delivery.data) === JSON.stringify(prior.data)
+        delivery.timestamp = JSON.stringify(delivery.credits) === JSON.stringify(prior.credits) &&
+          JSON.stringify(delivery.data) === JSON.stringify(prior.data)
           ? prior.timestamp
           : new Date(Math.max(Date.now(), Date.parse(prior.timestamp) + 1)).toISOString();
       }

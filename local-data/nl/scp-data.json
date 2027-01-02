@@ -1,7 +1,7 @@
 {
   "totalCount": 16,
   "language": "nl",
-  "timestamp": "2026-12-25T13:23:09.327Z",
+  "timestamp": "2027-01-02T09:38:24.359Z",
   "duration": 11,
   "status": "completed",
   "statistics": {
@@ -1268,5 +1268,6 @@
       "descriptionContentSha256": "82b3151eaf0c3d8c98e0c71653b35d0f268e8457a312441db68f220c52bf4b67"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["name:scp-wiki.wikidot.com:xian","Xian"],["wikidot:231165","deusprogrammer",1],["wikidot:418890","Chameleon X",1],["wikidot:414239","Gabriel Jade",1],["wikidot:571081","qntm",1],["wikidot:273148","CptBellman",1],["wikidot:398985","Zaeyde",1],["wikidot:453417","Dr Dan",1],["wikidot:175861","Moto42",1],["name:scp-wiki.wikidot.com:dantensen","Dantensen"],["wikidot:222125","snorlison",1],["wikidot:224440","AdminBright",1]],"articles":{"scp-nl.wikidot.com/scp-002":[{},{},"unknown"],"scp-nl.wikidot.com/scp-003":[{"0":"A"},{}],"scp-nl.wikidot.com/scp-004":[{"1":"A"},{}],"scp-nl.wikidot.com/scp-005":[{},{},"unknown"],"scp-nl.wikidot.com/scp-008":[{},{},"unknown"],"scp-nl.wikidot.com/scp-009":[{"2":"A"},{}],"scp-nl.wikidot.com/scp-031":[{},{},"anonymous"],"scp-nl.wikidot.com/scp-049":[{"3":"A"},{}],"scp-nl.wikidot.com/scp-055":[{"4":"A","5":"A"},{}],"scp-nl.wikidot.com/scp-087":[{"6":"A"},{}],"scp-nl.wikidot.com/scp-096":[{"7":"A"},{}],"scp-nl.wikidot.com/scp-169":[{},{},"unknown"],"scp-nl.wikidot.com/scp-173":[{"8":"A"},{}],"scp-nl.wikidot.com/scp-239":[{"9":"A"},{}],"scp-nl.wikidot.com/scp-500":[{"10":"A"},{}],"scp-nl.wikidot.com/scp-963":[{"11":"B"},{}]}}
 }

@@ -1,7 +1,7 @@
 {
   "totalCount": 24,
   "language": "int",
-  "timestamp": "2027-01-01T17:01:25.486Z",
+  "timestamp": "2027-01-02T09:38:22.827Z",
   "duration": 19,
   "status": "completed",
   "statistics": {
@@ -1715,5 +1715,6 @@
       "descriptionContentSha256": "69e60b6e9579384ecf45b8953c29fe00dbf627d3fa1f0ad48e6173ef51bb1c3f"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["wikidot:3262924","Einer von Rabe",1],["wikidot:2082072","Dr Ore",1],["wikidot:3296783","macro_au_micro",1],["wikidot:6045959","thatonetranslator",1],["wikidot:4250866","slashannemoo",1],["wikidot:2872229","DrGraph",1],["wikidot:7448979","Civil Western",1],["wikidot:5844683","Ethagon",1],["wikidot:8206095","StrangerSwing",1],["wikidot:1449809","DrJohannes",1],["wikidot:7872457","Cauchynambour",1],["wikidot:3672532","Luke mcDonut",1],["wikidot:7894627","SYTYCFanon",1],["wikidot:6436213","Perdoh",1],["wikidot:6611312","hitsujikaip",1],["wikidot:6498353","fluxman",1],["wikidot:5415046","vomiter",1],["wikidot:6491862","igangsu",1],["wikidot:5013754","ting129",1],["wikidot:6405122","Migueludeom",1],["wikidot:3952131","Crow-Cat",1],["wikidot:7118294","Felixou",1],["wikidot:6657366","basirskipreader",1],["wikidot:6479803","HarryBlank",1],["wikidot:4187885","Rounderhouse",1],["wikidot:3487700","Uncle Nicolini",1],["wikidot:3192703","Reyas",1],["wikidot:6852037","Kilerpoyo",1],["name:scp-int.wikidot.com:jtdn%20(scp-fr)","jtdn (SCP-FR)"],["name:scp-int.wikidot.com:lechuganinja%20(scp-es)","LechugaNinja (SCP-ES)"],["name:scp-int.wikidot.com:luis%20gm","Luis Gm"],["name:scp-int.wikidot.com:amones","Amones"]],"articles":{"scp-int.wikidot.com/scp-003-int":[{"0":"B"},{}],"scp-int.wikidot.com/scp-005-int":[{"1":"B"},{}],"scp-int.wikidot.com/scp-006-int":[{"2":"A","3":"A"},{}],"scp-int.wikidot.com/scp-007-int":[{"4":"A","5":"A"},{}],"scp-int.wikidot.com/scp-009-int":[{"1":"A","4":"A"},{}],"scp-int.wikidot.com/scp-010-int":[{"1":"A","4":"A"},{}],"scp-int.wikidot.com/scp-011-int":[{"1":"A","4":"A"},{}],"scp-int.wikidot.com/scp-014-int":[{"6":"A","7":"A"},{}],"scp-int.wikidot.com/scp-015-int":[{"8":"A","9":"A"},{}],"scp-int.wikidot.com/scp-021-int":[{"10":"A","11":"A"},{}],"scp-int.wikidot.com/scp-042-int":[{"12":"A","13":"A"},{}],"scp-int.wikidot.com/scp-045-int":[{"14":"A","15":"A","16":"A","17":"A","18":"A","19":"A"},{}],"scp-int.wikidot.com/scp-050-int":[{"20":"B"},{}],"scp-int.wikidot.com/scp-055-int":[{"21":"A","22":"A"},{}],"scp-int.wikidot.com/scp-057-int":[{"23":"B","24":"B","25":"B"},{}],"scp-int.wikidot.com/scp-075-int":[{"0":"A","26":"A","27":"A"},{}],"scp-int.wikidot.com/scp-097-int":[{"28":"A","29":"A"},{}],"scp-int.wikidot.com/scp-099-int":[{"30":"A","31":"A"},{}]}}
 }

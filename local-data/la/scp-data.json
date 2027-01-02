@@ -1,7 +1,7 @@
 {
   "totalCount": 11,
   "language": "la",
-  "timestamp": "2027-01-01T17:01:26.235Z",
+  "timestamp": "2027-01-02T09:38:24.358Z",
   "duration": 7,
   "status": "completed",
   "statistics": {
@@ -613,5 +613,6 @@
       "descriptionContentSha256": "f3e75fdf8358ee6dc890bce4c0217a922a6ed9bb5c50f19142f02bc0db334041"
     }
   ],
-  "tagSchemaVersion": 2
+  "tagSchemaVersion": 2,
+  "credits": {"version":1,"people":[["wikidot:175861","Moto42",1]],"articles":{"scp-la.wikidot.com/scp-005":[{},{},"unknown"],"scp-la.wikidot.com/scp-066":[{},{},"unknown"],"scp-la.wikidot.com/scp-079":[{},{},"unknown"],"scp-la.wikidot.com/scp-173":[{"0":"A"},{}]}}
 }
