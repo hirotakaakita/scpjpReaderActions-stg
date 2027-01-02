@@ -9980,6 +9980,28 @@
       "startedAt": "2026-12-27T00:10:22.763Z",
       "messageName": "projects/scpjp-reader-stg/messages/9005579609346984491",
       "sentAt": "2026-12-27T00:10:25.019Z"
+    },
+    {
+      "id": "th/2027-01-02",
+      "lang": "th",
+      "window": "2027-01-02",
+      "items": [
+        {
+          "itemId": "scp-series-9082",
+          "titleJP": "ไลฟ์จากห้องแดง"
+        },
+        {
+          "itemId": "scp-series-th-172",
+          "titleJP": "SCP-172-TH"
+        },
+        {
+          "itemId": "scp-series-8557",
+          "titleJP": "อีกแล้วรึนาร์ซิสซัส?"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2027-01-02T12:34:30.914Z"
     }
   ]
 }
